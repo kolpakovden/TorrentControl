@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "last_attempt_at": "2026-12-05T08:06:06.358205+00:00",
-  "last_error": "",
-  "consecutive_failures": 0,
-  "trigger": "refresh-feed:schedule",
-  "run_id": "47497349532",
+  "last_attempt_at": "2026-12-18T18:30:37.143061+00:00",
+  "last_error": "UpstreamHTTP=525",
+  "consecutive_failures": 1,
+  "trigger": "cache-metadata:schedule",
+  "run_id": "50360969933",
   "last_success_at": "2026-12-05T08:06:06.358205+00:00"
 }
